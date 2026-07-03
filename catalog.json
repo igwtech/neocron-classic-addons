@@ -8,6 +8,15 @@
       "category": "graphics",
       "repoUrl": "https://github.com/igwtech/neocron-classic-reshade",
       "version": "0.1.0"
+    },
+    {
+      "id": "neocron-classic-reshade-quality",
+      "name": "ReShade Quality — Ambient Occlusion + SSR (DX11)",
+      "description": "Adds depth-based ambient occlusion (qUINT MXAO) and screen-space reflections on top of the base ReShade addon. Grounds objects and adds interior depth using the DX11 client's depth buffer. Requires the base ReShade addon.",
+      "author": "igwtech / Neocron Community",
+      "category": "graphics",
+      "repoUrl": "https://github.com/igwtech/neocron-classic-reshade-quality",
+      "version": "0.1.0"
     }
   ]
 }
