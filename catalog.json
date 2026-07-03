@@ -1,0 +1,13 @@
+{
+  "addons": [
+    {
+      "id": "neocron-classic-reshade",
+      "name": "ReShade — Enhanced Visuals (DX11)",
+      "description": "ReShade post-processing for the DirectX 11 client, with a conservative default preset (Clarity, Colourfulness, Adaptive Sharpen, Curves) that needs no depth buffer — so it works under Proton/DXVK too. Press Home in-game to tune or add effects.",
+      "author": "igwtech / Neocron Community",
+      "category": "graphics",
+      "repoUrl": "https://github.com/igwtech/neocron-classic-reshade",
+      "version": "0.1.0"
+    }
+  ]
+}
